@@ -1,5 +1,5 @@
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
@@ -19,7 +19,7 @@ class Cog (commands .Cog ):
     def __str__ (self )->str :
         return "{0.__class__.__name__}".format (self )
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.

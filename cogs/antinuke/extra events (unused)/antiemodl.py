@@ -1,5 +1,5 @@
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
@@ -101,7 +101,7 @@ class AntiEmojiDelete (commands .Cog ):
         print (f"Failed to kick {executor.id} after multiple attempts due to rate limits.")
 
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.

@@ -1,5 +1,5 @@
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
@@ -192,29 +192,29 @@ class Owner (commands .Cog ):
     @commands .is_owner ()
     async def staff_add (self ,ctx ,user :discord .User ):
         if user .id in self .staff :
-            aegis =discord .Embed (title ="<:icon_danger:1373170993236803688> Access Denied",description =f"{user} is already in the staff list.",color =0x000000 )
-            await ctx .reply (embed =aegis ,mention_author =False )
+            Shin =discord .Embed (title ="<:icon_danger:1373170993236803688> Access Denied",description =f"{user} is already in the staff list.",color =0x000000 )
+            await ctx .reply (embed =Shin ,mention_author =False )
         else :
             self .staff .add (user .id )
             async with aiosqlite .connect (self .db_path )as db :
                 await db .execute ('INSERT OR IGNORE INTO staff (id) VALUES (?)',(user .id ,))
                 await db .commit ()
-            aegis2 =discord .Embed (title ="<:icon_tick:1372375089668161597>Success",description =f"Added {user} to the staff list.",color =0x000000 )
-            await ctx .reply (embed =aegis2 ,mention_author =False )
+            Shin2 =discord .Embed (title ="<:icon_tick:1372375089668161597>Success",description =f"Added {user} to the staff list.",color =0x000000 )
+            await ctx .reply (embed =Shin2 ,mention_author =False )
 
     @commands .command (name ="staff_remove",aliases =["staffremove","removestaff"],help ="Removes a user from the staff list.")
     @commands .is_owner ()
     async def staff_remove (self ,ctx ,user :discord .User ):
         if user .id not in self .staff :
-            aegis =discord .Embed (title ="<:icon_danger:1373170993236803688> Access Denied",description =f"{user} is not in the staff list.",color =0x000000 )
-            await ctx .reply (embed =aegis ,mention_author =False )
+            Shin =discord .Embed (title ="<:icon_danger:1373170993236803688> Access Denied",description =f"{user} is not in the staff list.",color =0x000000 )
+            await ctx .reply (embed =Shin ,mention_author =False )
         else :
             self .staff .remove (user .id )
             async with aiosqlite .connect (self .db_path )as db :
                 await db .execute ('DELETE FROM staff WHERE id = ?',(user .id ,))
                 await db .commit ()
-                aegis2 =discord .Embed (title ="<:icon_tick:1372375089668161597>Success",description =f"Removed {user} from the staff list.",color =0x000000 )
-            await ctx .reply (embed =aegis2 ,mention_author =False )
+                Shin2 =discord .Embed (title ="<:icon_tick:1372375089668161597>Success",description =f"Removed {user} from the staff list.",color =0x000000 )
+            await ctx .reply (embed =Shin2 ,mention_author =False )
 
     @commands .command (name ="staff_list",aliases =["stafflist","liststaff","staffs"],help ="Lists all staff members.")
     @commands .is_owner ()
@@ -227,8 +227,8 @@ class Owner (commands .Cog ):
                 member =await self .client .fetch_user (staff_id )
                 member_list .append (f"{member.name}#{member.discriminator} (ID: {staff_id})")
             staff_display ="\n".join (member_list )
-            aegis =discord .Embed (title ="<:icon_tick:1372375089668161597>Quantum Staffs",description =f"\n{staff_display}",color =0x000000 )
-            await ctx .send (embed =aegis )
+            Shin =discord .Embed (title ="<:icon_tick:1372375089668161597>Quantum Staffs",description =f"\n{staff_display}",color =0x000000 )
+            await ctx .send (embed =Shin )
 
     @commands .command (name ="slist")
     @commands .check (is_owner_or_staff )
@@ -1090,7 +1090,7 @@ class Badges (commands .Cog ):
 
 
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.

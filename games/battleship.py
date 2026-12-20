@@ -1,5 +1,5 @@
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
@@ -443,7 +443,7 @@ class BattleShip :
         return self .message1 ,self .message2 
 
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.

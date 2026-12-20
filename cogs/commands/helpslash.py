@@ -1,5 +1,5 @@
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
@@ -977,7 +977,7 @@ async def setup (client ):
     await client .add_cog (HelpSlash (client ))
 
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.

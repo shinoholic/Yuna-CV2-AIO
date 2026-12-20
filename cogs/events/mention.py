@@ -1,5 +1,5 @@
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
@@ -112,6 +112,6 @@ class Mention (commands .Cog ):
                 view.add_item(container)
                 await message .channel .send (view=view)
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
 """

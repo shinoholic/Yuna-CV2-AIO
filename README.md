@@ -69,7 +69,7 @@ BOT_PREFIX=!
 
 ### 👨‍💻 Development Team
 
-**Developer:** Aegis  
+**Developer:** Shin  
 **Discord:** `shinoholic`  
 **Community:** AeroX Development  
 **Discord Server:** [discord.gg/aerox](https://discord.gg/aerox)

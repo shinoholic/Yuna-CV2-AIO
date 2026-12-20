@@ -1,5 +1,5 @@
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
@@ -182,7 +182,7 @@ async def setup(bot):
     await bot.add_cog(UnbanAll(bot))
 
 """
-@Author: Aegis
+@Author: Shin
     + Discord: Solcodez
     + Community: https://discord.strelix.xyz (AeroX Development)
     + for any queries reach out Community or DM me.

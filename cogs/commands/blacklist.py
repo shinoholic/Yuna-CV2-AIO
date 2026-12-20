@@ -1,5 +1,5 @@
 """
-: ! Aegis !
+: ! Shin !
     + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
@@ -11,7 +11,7 @@ import aiosqlite
 import os 
 from utils .Tools import *
 from typing import Union 
-from utils .paginator import Paginator as aegis 
+from utils .paginator import Paginator as Shin 
 
 
 class BlacklistWordSource (menus .ListPageSource ):
@@ -201,7 +201,7 @@ class Blacklist (commands .Cog ):
         "➜ `blacklistword bypass list` - Show the list of bypassed roles/users."
         ]
 
-        paginator =aegis (
+        paginator =Shin (
         source =BlacklistWordSource (commands_list ),
         ctx =ctx 
         )
