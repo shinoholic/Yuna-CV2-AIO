@@ -2,7 +2,7 @@ from __future__ import annotations
 
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """
@@ -44,7 +44,7 @@ __all__ :tuple [str ,...]=(
 
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """

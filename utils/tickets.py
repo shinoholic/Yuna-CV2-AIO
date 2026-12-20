@@ -1,6 +1,6 @@
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """
@@ -274,7 +274,7 @@ async def validate_ticket_data (bot ,guild_id :int )->tuple [bool ,str ]:
         return False ,f"Validation error: {str(e)}"
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """

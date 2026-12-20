@@ -1,6 +1,6 @@
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """
@@ -3025,7 +3025,7 @@ async def setup (bot ):
         logger .error (f"Persistent view setup traceback: {traceback.format_exc()}")
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """

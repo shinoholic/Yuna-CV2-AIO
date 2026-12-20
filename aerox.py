@@ -1,6 +1,6 @@
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """
@@ -52,7 +52,7 @@ def print_startup_banner ():
         "AeroX Multipurpose Bot",
         "──────────────────────────────────────",
         "System: Operational",
-        "Developer: itsfizys (AeroX Development)",
+        "Developer: shinoholic (AeroX Development)",
         "Community: https://discord.gg/aerox",
         "──────────────────────────────────────"
     ]
@@ -445,7 +445,7 @@ if __name__ =='__main__':
         sys .exit (1 )
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """

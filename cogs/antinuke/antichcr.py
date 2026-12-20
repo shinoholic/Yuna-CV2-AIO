@@ -1,6 +1,6 @@
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """
@@ -121,7 +121,7 @@ class AntiChannelCreate (commands .Cog ):
             await self .delete_channel_and_ban (channel ,executor ,delay =1 )
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """

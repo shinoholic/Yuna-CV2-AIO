@@ -1,6 +1,6 @@
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """
@@ -121,9 +121,9 @@ class StatsLayout(ui.LayoutView):
         self.container.add_item(ui.TextDisplay("# Bot Team "))
         self.container.add_item(ui.Separator())
 
-        self.container.add_item(ui.TextDisplay("Developer:\n- [itsfizys](https://discord.com/users/1124248109472550993)"))
+        self.container.add_item(ui.TextDisplay("Developer:\n- [shinoholic](https://discord.com/users/1124248109472550993)"))
 
-        self.container.add_item(ui.TextDisplay("Owner:\n- [hiro.null](https://discord.com/users/1417216411629260820)\n- [itsfizys](https://discord.com/users/1124248109472550993)"))
+        self.container.add_item(ui.TextDisplay("Owner:\n- [hiro.null](https://discord.com/users/1417216411629260820)\n- [shinoholic](https://discord.com/users/1124248109472550993)"))
 
         self.container.add_item(ui.Separator())
         self.container.add_item(self.select_menu)
@@ -179,7 +179,7 @@ async def setup(bot):
 
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """

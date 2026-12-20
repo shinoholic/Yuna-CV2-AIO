@@ -1,6 +1,6 @@
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
     + Community: https://discord.gg/aerox (AeroX Development )
     + for any queries reach out Community or DM me.
 """
@@ -106,12 +106,12 @@ class Mention (commands .Cog ):
                     f"I'm **Yuna**, your intelligent and friendly companion. <a:ButterflyWhite:1479361913812025386>\n"
                     f"> - **Server Prefix:** `{prefix}`\n"
                     f"> - **Total Commands:** `{self.bot.total_commands if hasattr(self.bot, 'total_commands') else '81'}`\n"
-                    f"> - **Developer:** [itsfizys](https://discord.com/users/1124248109472550993)"
+                    f"> - **Developer:** [shinoholic](https://discord.com/users/1124248109472550993)"
                 )
                 container.add_item(ui.TextDisplay(content))
                 view.add_item(container)
                 await message .channel .send (view=view)
 """
 : ! Aegis !
-    + Discord: itsfizys
+    + Discord: shinoholic
 """
